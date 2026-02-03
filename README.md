@@ -826,39 +826,33 @@ path = kagglehub.dataset_download("sartajbhuvaji/brain-tumor-classification-mri"
 print("Veri seti yolu:", path)
 ```
 
-### 3. Notebook Çalıştırma
-```bash
-# Jupyter Notebook başlat
-jupyter notebook
-
-# Sırasıyla çalıştır:
-# 1. EfficientNetB0.ipynb (baseline)
-# 2. brain_tumor_cross_vit.ipynb (Fourier-ViT)
-# 3. brain_tumor_WaveletCrossViT_v4.ipynb (Wavelet)
-# 4. Swin_Fourier_DualNet_v6.ipynb (en iyi model)
-```
-
 ---
 
 ## 📚 Dosya Yapısı
 
 ```
-vit/
-├── brain_tumor_cross_vit.ipynb          # Fourier-ViT v1 (Temel Model)
-├── brain_tumor_cross_vit_v2.ipynb       # Fourier-ViT v2 (Glioma Denemeleri)
-├── brain_tumor_crass_attention_v3.ipynb # Cross-Attention ViT v3
-├── brain_tumor_WaveletCrossViT_v4.ipynb # Wavelet + Cross-Attention v4
-├── Swin_Fourier_DualNet_v6.ipynb        # Swin + Fourier v6 (En İyi)
-├── EfficientNetB0.ipynb                  # EfficientNetB0 Baseline
-├── Resnet50.ipynb                        # ResNet50 Baseline
-├── VGG_16.ipynb                          # VGG16 Baseline
-├── v1vit.txt                             # Fourier-ViT v1 mimari şeması
-├── v3cross.txt                           # Cross-Attention v3 mimari şeması
-├── v4wawelet.txt                         # WaveletCrossViT v4 mimari şeması
-├── v5swin1.txt                           # Swin-Fourier DualNet şeması
-├── v5swin2.txt                           # Swin Transformer detay şeması
-├── rapor.md                              # Detaylı akademik rapor
-└── README.md                             # Bu dosya
+brain-tumor-classification-vit/
+│
+├── cnn/                                   # Geleneksel CNN Modelleri
+│   ├── EfficientNetB0.ipynb              # EfficientNetB0 Transfer Learning
+│   ├── Resnet50.ipynb                    # ResNet50 Transfer Learning
+│   └── VGG_16.ipynb                      # VGG16 Fine-tuning
+│
+├── vit/                                   # Vision Transformer Modelleri
+│   ├── brain_tumor_cross_vit.ipynb       # Fourier-ViT v1 (Temel Model)
+│   ├── brain_tumor_cross_vit_v2.ipynb    # Fourier-ViT v2 (Glioma Denemeleri)
+│   ├── brain_tumor_crass_attention_v3.ipynb  # Cross-Attention ViT v3
+│   ├── brain_tumor_WaveletCrossViT_v4.ipynb  # Wavelet + Cross-Attention v4
+│   └── Swin_Fourier_DualNet_v6.ipynb     # Swin + Fourier v6 (En İyi)
+│
+├── models-architectures/                  # Mimari Şemaları
+│   ├── v1vit.txt                         # Fourier-ViT v1 şeması
+│   ├── v3cross.txt                       # Cross-Attention v3 şeması
+│   ├── v4wawelet.txt                     # WaveletCrossViT v4 şeması
+│   ├── v5swin1.txt                       # Swin-Fourier DualNet şeması
+│   └── v5swin2.txt                       # Swin Transformer detay şeması
+│
+└── README.md                              # Proje dokümantasyonu
 ```
 
 ---
